@@ -13,27 +13,27 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 88.7,
-  "feels_like": 86.67,
-  "temp_min": 87.48,
-  "temp_max": 90.93,
-  "pressure": 1014,
-  "humidity": 31,
-  "sea_level": 1014,
-  "grnd_level": 1014
+  "temp": 83.17,
+  "feels_like": 83.41,
+  "temp_min": 80.92,
+  "temp_max": 87.84,
+  "pressure": 1012,
+  "humidity": 46,
+  "sea_level": 1012,
+  "grnd_level": 1012
  },
  "visibility": 10000,
  "wind": {
-  "speed": 3.44,
-  "deg": 10
+  "speed": 16.11,
+  "deg": 110
  },
  "clouds": {
   "all": 0
  },
- "dt": 1795969571,
+ "dt": 1795992550,
  "sys": {
-  "type": 2,
-  "id": 2020613,
+  "type": 1,
+  "id": 8224,
   "country": "AR",
   "sunrise": 1795941265,
   "sunset": 1795992575

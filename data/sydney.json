@@ -8,32 +8,32 @@
    "id": 801,
    "main": "Clouds",
    "description": "few clouds",
-   "icon": "02n"
+   "icon": "02d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 63.48,
-  "feels_like": 62.96,
-  "temp_min": 59.36,
-  "temp_max": 65.41,
-  "pressure": 1010,
-  "humidity": 73,
-  "sea_level": 1010,
-  "grnd_level": 1006
+  "temp": 71.24,
+  "feels_like": 70.18,
+  "temp_min": 70.9,
+  "temp_max": 73.18,
+  "pressure": 1016,
+  "humidity": 45,
+  "sea_level": 1016,
+  "grnd_level": 1011
  },
  "visibility": 10000,
  "wind": {
-  "speed": 4.61,
-  "deg": 270
+  "speed": 8.05,
+  "deg": 210
  },
  "clouds": {
-  "all": 16
+  "all": 20
  },
- "dt": 1795969628,
+ "dt": 1795992503,
  "sys": {
-  "type": 2,
-  "id": 2091046,
+  "type": 1,
+  "id": 9600,
   "country": "AU",
   "sunrise": 1795977470,
   "sunset": 1796028588
