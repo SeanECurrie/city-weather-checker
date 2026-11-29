@@ -5,41 +5,38 @@
  },
  "weather": [
   {
-   "id": 500,
-   "main": "Rain",
-   "description": "light rain",
-   "icon": "10n"
+   "id": 803,
+   "main": "Clouds",
+   "description": "broken clouds",
+   "icon": "04n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 52.95,
-  "feels_like": 51.51,
-  "temp_min": 52.95,
-  "temp_max": 53.53,
-  "pressure": 1021,
-  "humidity": 76,
-  "sea_level": 1021,
+  "temp": 51.01,
+  "feels_like": 49.62,
+  "temp_min": 50.95,
+  "temp_max": 51.73,
+  "pressure": 1023,
+  "humidity": 81,
+  "sea_level": 1023,
   "grnd_level": 779
  },
  "visibility": 10000,
  "wind": {
-  "speed": 11.5,
-  "deg": 150
- },
- "rain": {
-  "1h": 0.19
+  "speed": 0,
+  "deg": 0
  },
  "clouds": {
-  "all": 100
+  "all": 75
  },
- "dt": 1795910338,
+ "dt": 1795936252,
  "sys": {
   "type": 2,
   "id": 47729,
   "country": "MX",
-  "sunrise": 1795870354,
-  "sunset": 1795910210
+  "sunrise": 1795956791,
+  "sunset": 1795996614
  },
  "timezone": -21600,
  "id": 3530597,

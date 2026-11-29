@@ -13,28 +13,28 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 81.5,
-  "feels_like": 83.25,
-  "temp_min": 78.69,
-  "temp_max": 81.93,
-  "pressure": 1016,
-  "humidity": 57,
-  "sea_level": 1016,
-  "grnd_level": 1016
+  "temp": 87.22,
+  "feels_like": 89.44,
+  "temp_min": 84.9,
+  "temp_max": 87.94,
+  "pressure": 1014,
+  "humidity": 49,
+  "sea_level": 1014,
+  "grnd_level": 1013
  },
  "visibility": 10000,
  "wind": {
-  "speed": 3.87,
-  "deg": 76,
-  "gust": 7.02
+  "speed": 9.64,
+  "deg": 49,
+  "gust": 15.03
  },
  "clouds": {
   "all": 100
  },
- "dt": 1795910264,
+ "dt": 1795936415,
  "sys": {
   "type": 2,
-  "id": 2112373,
+  "id": 2113607,
   "country": "TH",
   "sunrise": 1795908277,
   "sunset": 1795949276
