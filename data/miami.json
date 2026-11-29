@@ -5,34 +5,35 @@
  },
  "weather": [
   {
-   "id": 804,
+   "id": 803,
    "main": "Clouds",
-   "description": "overcast clouds",
-   "icon": "04n"
+   "description": "broken clouds",
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 61.16,
-  "feels_like": 61.25,
-  "temp_min": 61.16,
-  "temp_max": 61.16,
+  "temp": 79.61,
+  "feels_like": 79.61,
+  "temp_min": 78.01,
+  "temp_max": 81.01,
   "pressure": 1019,
-  "humidity": 91,
+  "humidity": 74,
   "sea_level": 1019,
   "grnd_level": 1018
  },
  "visibility": 10000,
  "wind": {
-  "speed": 3.62,
-  "deg": 358,
-  "gust": 6.89
+  "speed": 10.36,
+  "deg": 110
  },
  "clouds": {
-  "all": 99
+  "all": 75
  },
- "dt": 1795935663,
+ "dt": 1795969559,
  "sys": {
+  "type": 2,
+  "id": 2009435,
   "country": "US",
   "sunrise": 1795952947,
   "sunset": 1795991368
