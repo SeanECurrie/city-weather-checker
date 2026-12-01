@@ -8,35 +8,35 @@
    "id": 711,
    "main": "Smoke",
    "description": "smoke",
-   "icon": "50n"
+   "icon": "50d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 84.18,
-  "feels_like": 88.11,
-  "temp_min": 84.18,
-  "temp_max": 84.18,
+  "temp": 89.55,
+  "feels_like": 88.32,
+  "temp_min": 88.95,
+  "temp_max": 89.58,
   "pressure": 1016,
-  "humidity": 61,
+  "humidity": 34,
   "sea_level": 1016,
-  "grnd_level": 1016
+  "grnd_level": 1015
  },
  "visibility": 2500,
  "wind": {
-  "speed": 6.91,
-  "deg": 360
+  "speed": 10.36,
+  "deg": 90
  },
  "clouds": {
   "all": 20
  },
- "dt": 1796054896,
+ "dt": 1796109324,
  "sys": {
   "type": 1,
   "id": 9052,
   "country": "IN",
-  "sunrise": 1796001893,
-  "sunset": 1796041787
+  "sunrise": 1796088330,
+  "sunset": 1796128193
  },
  "timezone": 19800,
  "id": 1275339,

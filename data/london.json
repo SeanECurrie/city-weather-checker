@@ -5,39 +5,41 @@
  },
  "weather": [
   {
-   "id": 803,
-   "main": "Clouds",
-   "description": "broken clouds",
-   "icon": "04n"
+   "id": 500,
+   "main": "Rain",
+   "description": "light rain",
+   "icon": "10n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 54.36,
-  "feels_like": 53.38,
-  "temp_min": 53.01,
-  "temp_max": 55.81,
-  "pressure": 1021,
-  "humidity": 83,
-  "sea_level": 1021,
-  "grnd_level": 1018
+  "temp": 52.72,
+  "feels_like": 51.96,
+  "temp_min": 51.51,
+  "temp_max": 53.71,
+  "pressure": 1018,
+  "humidity": 91,
+  "sea_level": 1018,
+  "grnd_level": 1015
  },
  "visibility": 10000,
  "wind": {
-  "speed": 14.09,
-  "deg": 207,
-  "gust": 33.11
+  "speed": 11.5,
+  "deg": 200
+ },
+ "rain": {
+  "1h": 0.37
  },
  "clouds": {
-  "all": 75
+  "all": 100
  },
- "dt": 1796054191,
+ "dt": 1796109320,
  "sys": {
   "type": 2,
   "id": 2075535,
   "country": "GB",
-  "sunrise": 1796024542,
-  "sunset": 1796054174
+  "sunrise": 1796111027,
+  "sunset": 1796140533
  },
  "timezone": 0,
  "id": 2643743,

@@ -8,36 +8,36 @@
    "id": 802,
    "main": "Clouds",
    "description": "scattered clouds",
-   "icon": "03d"
+   "icon": "03n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 42.62,
-  "feels_like": 35.8,
-  "temp_min": 41.32,
-  "temp_max": 44.31,
-  "pressure": 1009,
-  "humidity": 64,
-  "sea_level": 1009,
-  "grnd_level": 988
+  "temp": 38.61,
+  "feels_like": 36.79,
+  "temp_min": 37.49,
+  "temp_max": 39.31,
+  "pressure": 1022,
+  "humidity": 71,
+  "sea_level": 1022,
+  "grnd_level": 1001
  },
  "visibility": 10000,
  "wind": {
-  "speed": 13,
-  "deg": 9,
-  "gust": 24
+  "speed": 3,
+  "deg": 251,
+  "gust": 5.99
  },
  "clouds": {
-  "all": 46
+  "all": 44
  },
- "dt": 1796054840,
+ "dt": 1796109319,
  "sys": {
   "type": 2,
   "id": 2040045,
   "country": "CA",
-  "sunrise": 1796041827,
-  "sunset": 1796074958
+  "sunrise": 1796128294,
+  "sunset": 1796161335
  },
  "timezone": -18000,
  "id": 6167865,

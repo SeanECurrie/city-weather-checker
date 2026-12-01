@@ -8,32 +8,32 @@
    "id": 800,
    "main": "Clear",
    "description": "clear sky",
-   "icon": "01n"
+   "icon": "01d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 48.63,
-  "feels_like": 48.63,
-  "temp_min": 47.82,
-  "temp_max": 48.63,
-  "pressure": 1022,
-  "humidity": 63,
-  "sea_level": 1022,
-  "grnd_level": 1020
+  "temp": 66.76,
+  "feels_like": 65.57,
+  "temp_min": 65.61,
+  "temp_max": 69.66,
+  "pressure": 1020,
+  "humidity": 52,
+  "sea_level": 1020,
+  "grnd_level": 1018
  },
  "visibility": 10000,
  "wind": {
-  "speed": 2.3,
-  "deg": 330
+  "speed": 10.36,
+  "deg": 180
  },
  "clouds": {
   "all": 0
  },
- "dt": 1796054184,
+ "dt": 1796109034,
  "sys": {
   "type": 2,
-  "id": 268395,
+  "id": 2113215,
   "country": "JP",
   "sunrise": 1796074332,
   "sunset": 1796110098
