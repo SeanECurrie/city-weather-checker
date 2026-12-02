@@ -13,27 +13,27 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 49.93,
-  "feels_like": 49.21,
-  "temp_min": 49.93,
-  "temp_max": 52.21,
+  "temp": 59.95,
+  "feels_like": 57.43,
+  "temp_min": 55.22,
+  "temp_max": 59.95,
   "pressure": 1020,
-  "humidity": 81,
+  "humidity": 38,
   "sea_level": 1020,
   "grnd_level": 782
  },
  "visibility": 10000,
  "wind": {
-  "speed": 3.44,
-  "deg": 60
+  "speed": 5.99,
+  "deg": 290
  },
  "clouds": {
   "all": 0
  },
- "dt": 1796109319,
+ "dt": 1796187270,
  "sys": {
-  "type": 1,
-  "id": 7146,
+  "type": 2,
+  "id": 47729,
   "country": "MX",
   "sunrise": 1796129666,
   "sunset": 1796169427

@@ -13,30 +13,30 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 72.77,
-  "feels_like": 72.61,
-  "temp_min": 71.22,
-  "temp_max": 74.95,
-  "pressure": 1019,
-  "humidity": 61,
-  "sea_level": 1019,
-  "grnd_level": 1014
+  "temp": 88.48,
+  "feels_like": 90.41,
+  "temp_min": 83.5,
+  "temp_max": 94.33,
+  "pressure": 1012,
+  "humidity": 46,
+  "sea_level": 1012,
+  "grnd_level": 1006
  },
  "visibility": 10000,
  "wind": {
   "speed": 21.85,
-  "deg": 30
+  "deg": 50
  },
  "clouds": {
   "all": 0
  },
- "dt": 1796109261,
+ "dt": 1796187393,
  "sys": {
   "type": 2,
-  "id": 2091046,
+  "id": 2010638,
   "country": "AU",
-  "sunrise": 1796063860,
-  "sunset": 1796115041
+  "sunrise": 1796150252,
+  "sunset": 1796201494
  },
  "timezone": 39600,
  "id": 2147714,

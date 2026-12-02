@@ -13,30 +13,30 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 84.31,
-  "feels_like": 84.49,
-  "temp_min": 84.13,
-  "temp_max": 85.24,
-  "pressure": 1018,
-  "humidity": 45,
-  "sea_level": 1018,
+  "temp": 76.98,
+  "feels_like": 77.29,
+  "temp_min": 76.93,
+  "temp_max": 77.25,
+  "pressure": 1019,
+  "humidity": 62,
+  "sea_level": 1019,
   "grnd_level": 1020
  },
  "visibility": 10000,
  "wind": {
-  "speed": 11.5,
-  "deg": 80
+  "speed": 10.36,
+  "deg": 150
  },
  "clouds": {
   "all": 0
  },
- "dt": 1796109172,
+ "dt": 1796187241,
  "sys": {
   "type": 1,
   "id": 7537,
   "country": "AE",
-  "sunrise": 1796093238,
-  "sunset": 1796131709
+  "sunrise": 1796179680,
+  "sunset": 1796218111
  },
  "timezone": 14400,
  "id": 292223,
