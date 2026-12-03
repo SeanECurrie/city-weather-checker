@@ -13,30 +13,30 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 62.44,
-  "feels_like": 61.57,
-  "temp_min": 60.42,
-  "temp_max": 64.31,
-  "pressure": 1028,
-  "humidity": 68,
-  "sea_level": 1028,
-  "grnd_level": 1027
+  "temp": 64.24,
+  "feels_like": 63.46,
+  "temp_min": 61.65,
+  "temp_max": 67.66,
+  "pressure": 1012,
+  "humidity": 66,
+  "sea_level": 1012,
+  "grnd_level": 1010
  },
- "visibility": 10000,
+ "visibility": 8000,
  "wind": {
-  "speed": 8.05,
-  "deg": 50
+  "speed": 18.41,
+  "deg": 210
  },
  "clouds": {
   "all": 75
  },
- "dt": 1796187337,
+ "dt": 1796273449,
  "sys": {
   "type": 2,
   "id": 268395,
   "country": "JP",
-  "sunrise": 1796160786,
-  "sunset": 1796196489
+  "sunrise": 1796247240,
+  "sunset": 1796282881
  },
  "timezone": 32400,
  "id": 1850144,
