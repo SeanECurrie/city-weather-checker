@@ -8,32 +8,32 @@
    "id": 721,
    "main": "Haze",
    "description": "haze",
-   "icon": "50d"
+   "icon": "50n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 69.73,
-  "feels_like": 69.4,
-  "temp_min": 69.73,
-  "temp_max": 69.89,
-  "pressure": 1018,
-  "humidity": 64,
-  "sea_level": 1018,
-  "grnd_level": 992
+  "temp": 66.29,
+  "feels_like": 65.39,
+  "temp_min": 66.29,
+  "temp_max": 66.29,
+  "pressure": 1016,
+  "humidity": 59,
+  "sea_level": 1016,
+  "grnd_level": 990
  },
- "visibility": 1200,
+ "visibility": 2400,
  "wind": {
-  "speed": 3.44,
-  "deg": 180
+  "speed": 4.61,
+  "deg": 110
  },
  "clouds": {
   "all": 40
  },
- "dt": 1796363304,
+ "dt": 1796395125,
  "sys": {
   "type": 1,
-  "id": 9161,
+  "id": 9165,
   "country": "IN",
   "sunrise": 1796347724,
   "sunset": 1796385240

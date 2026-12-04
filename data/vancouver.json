@@ -5,38 +5,38 @@
  },
  "weather": [
   {
-   "id": 803,
-   "main": "Clouds",
-   "description": "broken clouds",
-   "icon": "04n"
+   "id": 741,
+   "main": "Fog",
+   "description": "fog",
+   "icon": "50n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 42.26,
-  "feels_like": 40.44,
-  "temp_min": 40.23,
-  "temp_max": 44.37,
-  "pressure": 1017,
-  "humidity": 97,
-  "sea_level": 1017,
-  "grnd_level": 990
+  "temp": 39.69,
+  "feels_like": 34.81,
+  "temp_min": 38.43,
+  "temp_max": 41.36,
+  "pressure": 1022,
+  "humidity": 99,
+  "sea_level": 1022,
+  "grnd_level": 995
  },
- "visibility": 10000,
+ "visibility": 402,
  "wind": {
-  "speed": 3.44,
-  "deg": 10
+  "speed": 6.91,
+  "deg": 70
  },
  "clouds": {
-  "all": 75
+  "all": 100
  },
- "dt": 1796363411,
+ "dt": 1796395316,
  "sys": {
   "type": 2,
-  "id": 2011597,
+  "id": 2110649,
   "country": "CA",
-  "sunrise": 1796312941,
-  "sunset": 1796343363
+  "sunrise": 1796399414,
+  "sunset": 1796429738
  },
  "timezone": -25200,
  "id": 6173331,

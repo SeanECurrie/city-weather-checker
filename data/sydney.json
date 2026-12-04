@@ -5,42 +5,41 @@
  },
  "weather": [
   {
-   "id": 500,
-   "main": "Rain",
-   "description": "light rain",
-   "icon": "10d"
+   "id": 802,
+   "main": "Clouds",
+   "description": "scattered clouds",
+   "icon": "03n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 95.34,
-  "feels_like": 93.49,
-  "temp_min": 94.71,
-  "temp_max": 103.89,
-  "pressure": 1007,
-  "humidity": 26,
-  "sea_level": 1007,
-  "grnd_level": 1002
+  "temp": 69.98,
+  "feels_like": 70.57,
+  "temp_min": 68.23,
+  "temp_max": 71.35,
+  "pressure": 1015,
+  "humidity": 83,
+  "sea_level": 1015,
+  "grnd_level": 1010
  },
  "visibility": 10000,
  "wind": {
-  "speed": 1.99,
-  "deg": 181,
-  "gust": 5.01
+  "speed": 17.27,
+  "deg": 180
  },
  "rain": {
-  "1h": 0.23
+  "1h": 0.1
  },
  "clouds": {
-  "all": 64
+  "all": 40
  },
- "dt": 1796363467,
+ "dt": 1796395263,
  "sys": {
   "type": 2,
   "id": 2018875,
   "country": "AU",
-  "sunrise": 1796323040,
-  "sunset": 1796374398
+  "sunrise": 1796409438,
+  "sunset": 1796460849
  },
  "timezone": 39600,
  "id": 2147714,
