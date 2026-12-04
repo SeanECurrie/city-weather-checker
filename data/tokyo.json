@@ -8,35 +8,35 @@
    "id": 801,
    "main": "Clouds",
    "description": "few clouds",
-   "icon": "02n"
+   "icon": "02d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 55.09,
-  "feels_like": 54.01,
-  "temp_min": 50.25,
-  "temp_max": 56.82,
-  "pressure": 1017,
-  "humidity": 79,
-  "sea_level": 1017,
-  "grnd_level": 1015
+  "temp": 48.13,
+  "feels_like": 44.46,
+  "temp_min": 47.64,
+  "temp_max": 49.66,
+  "pressure": 1018,
+  "humidity": 73,
+  "sea_level": 1018,
+  "grnd_level": 1016
  },
  "visibility": 10000,
  "wind": {
-  "speed": 11.5,
-  "deg": 250
+  "speed": 8.05,
+  "deg": 360
  },
  "clouds": {
   "all": 20
  },
- "dt": 1796395351,
+ "dt": 1796423254,
  "sys": {
   "type": 2,
   "id": 268395,
   "country": "JP",
-  "sunrise": 1796333692,
-  "sunset": 1796369275
+  "sunrise": 1796420144,
+  "sunset": 1796455671
  },
  "timezone": 32400,
  "id": 1850144,
