@@ -13,30 +13,30 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 84.99,
-  "feels_like": 83.35,
-  "temp_min": 84.18,
-  "temp_max": 85.95,
-  "pressure": 1017,
-  "humidity": 34,
-  "sea_level": 1017,
-  "grnd_level": 1017
+  "temp": 89.55,
+  "feels_like": 91.02,
+  "temp_min": 87.94,
+  "temp_max": 89.58,
+  "pressure": 1014,
+  "humidity": 43,
+  "sea_level": 1014,
+  "grnd_level": 1014
  },
  "visibility": 2500,
  "wind": {
   "speed": 9.22,
-  "deg": 30
+  "deg": 120
  },
  "clouds": {
-  "all": 1
+  "all": 20
  },
- "dt": 1796273308,
+ "dt": 1796363539,
  "sys": {
   "type": 1,
   "id": 9052,
   "country": "IN",
-  "sunrise": 1796261204,
-  "sunset": 1796301010
+  "sunrise": 1796347641,
+  "sunset": 1796387420
  },
  "timezone": 19800,
  "id": 1275339,

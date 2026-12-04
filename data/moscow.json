@@ -8,36 +8,36 @@
    "id": 804,
    "main": "Clouds",
    "description": "overcast clouds",
-   "icon": "04n"
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 23.43,
-  "feels_like": 16.27,
-  "temp_min": 23.43,
-  "temp_max": 23.52,
-  "pressure": 1030,
-  "humidity": 86,
-  "sea_level": 1030,
-  "grnd_level": 1010
+  "temp": 22.8,
+  "feels_like": 16.07,
+  "temp_min": 22.66,
+  "temp_max": 24.39,
+  "pressure": 1018,
+  "humidity": 62,
+  "sea_level": 1018,
+  "grnd_level": 998
  },
- "visibility": 4036,
+ "visibility": 9660,
  "wind": {
-  "speed": 5.75,
-  "deg": 127,
-  "gust": 12.82
+  "speed": 5.19,
+  "deg": 152,
+  "gust": 11.27
  },
  "clouds": {
   "all": 100
  },
- "dt": 1796273463,
+ "dt": 1796363348,
  "sys": {
-  "type": 1,
-  "id": 9027,
+  "type": 2,
+  "id": 2095214,
   "country": "RU",
-  "sunrise": 1796276268,
-  "sunset": 1796302862
+  "sunrise": 1796362761,
+  "sunset": 1796389217
  },
  "timezone": 10800,
  "id": 524901,
