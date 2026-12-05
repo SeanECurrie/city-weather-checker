@@ -5,24 +5,24 @@
  },
  "weather": [
   {
-   "id": 701,
-   "main": "Mist",
-   "description": "mist",
-   "icon": "50n"
+   "id": 804,
+   "main": "Clouds",
+   "description": "overcast clouds",
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 29.73,
-  "feels_like": 29.73,
-  "temp_min": 27.95,
-  "temp_max": 30.96,
-  "pressure": 1039,
-  "humidity": 90,
-  "sea_level": 1039,
-  "grnd_level": 1034
+  "temp": 30.34,
+  "feels_like": 30.34,
+  "temp_min": 29.01,
+  "temp_max": 32.32,
+  "pressure": 1038,
+  "humidity": 97,
+  "sea_level": 1038,
+  "grnd_level": 1033
  },
- "visibility": 2500,
+ "visibility": 10000,
  "wind": {
   "speed": 1.14,
   "deg": 0
@@ -30,10 +30,10 @@
  "clouds": {
   "all": 100
  },
- "dt": 1796442360,
+ "dt": 1796476217,
  "sys": {
   "type": 2,
-  "id": 2033447,
+  "id": 2004886,
   "country": "DE",
   "sunrise": 1796453992,
   "sunset": 1796482455

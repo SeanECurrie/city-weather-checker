@@ -8,35 +8,35 @@
    "id": 802,
    "main": "Clouds",
    "description": "scattered clouds",
-   "icon": "03d"
+   "icon": "03n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 70.95,
-  "feels_like": 71.04,
-  "temp_min": 69.4,
-  "temp_max": 71.55,
+  "temp": 63.97,
+  "feels_like": 64.15,
+  "temp_min": 61.75,
+  "temp_max": 65.32,
   "pressure": 1020,
-  "humidity": 70,
+  "humidity": 87,
   "sea_level": 1020,
   "grnd_level": 1016
  },
  "visibility": 10000,
  "wind": {
-  "speed": 16.11,
-  "deg": 250
+  "speed": 12.66,
+  "deg": 290
  },
  "clouds": {
   "all": 40
  },
- "dt": 1796442529,
+ "dt": 1796476498,
  "sys": {
   "type": 2,
   "id": 2012285,
   "country": "NZ",
-  "sunrise": 1796403306,
-  "sunset": 1796455669
+  "sunrise": 1796489702,
+  "sunset": 1796542122
  },
  "timezone": 46800,
  "id": 2193733,

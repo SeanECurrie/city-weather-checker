@@ -13,30 +13,30 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 43.68,
-  "feels_like": 39.61,
-  "temp_min": 42.24,
-  "temp_max": 45.55,
-  "pressure": 1026,
-  "humidity": 94,
-  "sea_level": 1026,
-  "grnd_level": 999
+  "temp": 43.79,
+  "feels_like": 39.2,
+  "temp_min": 42.28,
+  "temp_max": 45.23,
+  "pressure": 1027,
+  "humidity": 95,
+  "sea_level": 1027,
+  "grnd_level": 1000
  },
- "visibility": 10000,
+ "visibility": 3335,
  "wind": {
-  "speed": 6.91,
+  "speed": 8.01,
   "deg": 80
  },
  "clouds": {
-  "all": 100
+  "all": 99
  },
- "dt": 1796442452,
+ "dt": 1796476319,
  "sys": {
   "type": 2,
   "id": 2011597,
   "country": "CA",
-  "sunrise": 1796399414,
-  "sunset": 1796429738
+  "sunrise": 1796485885,
+  "sunset": 1796516115
  },
  "timezone": -25200,
  "id": 6173331,

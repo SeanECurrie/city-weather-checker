@@ -8,30 +8,30 @@
    "id": 801,
    "main": "Clouds",
    "description": "few clouds",
-   "icon": "02n"
+   "icon": "02d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 77,
-  "feels_like": 78.73,
-  "temp_min": 77,
-  "temp_max": 77,
-  "pressure": 1011,
-  "humidity": 92,
-  "sea_level": 1011,
-  "grnd_level": 1011
+  "temp": 102.33,
+  "feels_like": 106.47,
+  "temp_min": 102.33,
+  "temp_max": 102.33,
+  "pressure": 1008,
+  "humidity": 30,
+  "sea_level": 1008,
+  "grnd_level": 1008
  },
  "visibility": 10000,
  "wind": {
-  "speed": 0.58,
-  "deg": 208,
-  "gust": 0.69
+  "speed": 0.34,
+  "deg": 213,
+  "gust": 4.03
  },
  "clouds": {
-  "all": 14
+  "all": 19
  },
- "dt": 1796442350,
+ "dt": 1796476453,
  "sys": {
   "country": "NG",
   "sunrise": 1796449379,
