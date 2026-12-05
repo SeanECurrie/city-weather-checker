@@ -8,30 +8,29 @@
    "id": 800,
    "main": "Clear",
    "description": "clear sky",
-   "icon": "01d"
+   "icon": "01n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 64.54,
-  "feels_like": 62.38,
-  "temp_min": 61.88,
-  "temp_max": 66.65,
-  "pressure": 1015,
-  "humidity": 36,
-  "sea_level": 1015,
-  "grnd_level": 1000
+  "temp": 56.12,
+  "feels_like": 53.69,
+  "temp_min": 54.21,
+  "temp_max": 58.3,
+  "pressure": 1017,
+  "humidity": 48,
+  "sea_level": 1017,
+  "grnd_level": 1002
  },
  "visibility": 10000,
  "wind": {
-  "speed": 16.11,
-  "deg": 260,
-  "gust": 20.71
+  "speed": 18.41,
+  "deg": 360
  },
  "clouds": {
   "all": 0
  },
- "dt": 1796423075,
+ "dt": 1796442262,
  "sys": {
   "type": 2,
   "id": 2075946,

@@ -8,33 +8,33 @@
    "id": 804,
    "main": "Clouds",
    "description": "overcast clouds",
-   "icon": "04n"
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 84.58,
-  "feels_like": 90.37,
-  "temp_min": 80.49,
-  "temp_max": 84.92,
-  "pressure": 1010,
-  "humidity": 66,
-  "sea_level": 1010,
-  "grnd_level": 1009
+  "temp": 90.91,
+  "feels_like": 97.36,
+  "temp_min": 89.49,
+  "temp_max": 91.89,
+  "pressure": 1012,
+  "humidity": 52,
+  "sea_level": 1012,
+  "grnd_level": 1012
  },
  "visibility": 10000,
  "wind": {
-  "speed": 4.74,
-  "deg": 339,
-  "gust": 7.07
+  "speed": 4.21,
+  "deg": 6,
+  "gust": 4.03
  },
  "clouds": {
-  "all": 89
+  "all": 93
  },
- "dt": 1796423076,
+ "dt": 1796442307,
  "sys": {
   "type": 2,
-  "id": 2112373,
+  "id": 2093772,
   "country": "TH",
   "sunrise": 1796426873,
   "sunset": 1796467751
