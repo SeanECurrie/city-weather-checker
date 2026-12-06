@@ -8,30 +8,30 @@
    "id": 804,
    "main": "Clouds",
    "description": "overcast clouds",
-   "icon": "04n"
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
   "temp": 37.29,
-  "feels_like": 37.29,
+  "feels_like": 33.44,
   "temp_min": 37.29,
   "temp_max": 37.29,
-  "pressure": 1019,
-  "humidity": 72,
-  "sea_level": 1019,
-  "grnd_level": 1014
+  "pressure": 1024,
+  "humidity": 71,
+  "sea_level": 1024,
+  "grnd_level": 1019
  },
- "visibility": 10000,
+ "visibility": 4954,
  "wind": {
-  "speed": 2.98,
-  "deg": 108,
-  "gust": 3.11
+  "speed": 4.83,
+  "deg": 151,
+  "gust": 9.89
  },
  "clouds": {
   "all": 100
  },
- "dt": 1796505981,
+ "dt": 1796524921,
  "sys": {
   "type": 1,
   "id": 9609,

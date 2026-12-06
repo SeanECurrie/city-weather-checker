@@ -1,221 +1,221 @@
 {
- "refreshed": 1796506121,
+ "refreshed": 1796524990,
  "cities": [
   {
    "city": "Chicago",
    "slug": "chicago",
    "main": "Clouds",
-   "dt": 1796505876
+   "dt": 1796524739
   },
   {
    "city": "New York",
    "slug": "new-york",
-   "main": "Clouds",
-   "dt": 1796505637
+   "main": "Clear",
+   "dt": 1796524860
   },
   {
    "city": "Los Angeles",
    "slug": "los-angeles",
    "main": "Clear",
-   "dt": 1796505751
+   "dt": 1796524631
   },
   {
    "city": "Seattle",
    "slug": "seattle",
-   "main": "Clouds",
-   "dt": 1796505962
+   "main": "Clear",
+   "dt": 1796524523
   },
   {
    "city": "Miami",
    "slug": "miami",
    "main": "Clouds",
-   "dt": 1796505928
+   "dt": 1796524742
   },
   {
    "city": "Denver",
    "slug": "denver",
-   "main": "Rain",
-   "dt": 1796505908
+   "main": "Snow",
+   "dt": 1796524703
   },
   {
    "city": "Phoenix",
    "slug": "phoenix",
-   "main": "Clouds",
-   "dt": 1796505563
+   "main": "Clear",
+   "dt": 1796524954
   },
   {
    "city": "Anchorage",
    "slug": "anchorage",
-   "main": "Mist",
-   "dt": 1796506015
+   "main": "Clear",
+   "dt": 1796524955
   },
   {
    "city": "Honolulu",
    "slug": "honolulu",
    "main": "Clouds",
-   "dt": 1796505902
+   "dt": 1796524983
   },
   {
    "city": "Toronto",
    "slug": "toronto",
    "main": "Clouds",
-   "dt": 1796505844
+   "dt": 1796524702
   },
   {
    "city": "Vancouver",
    "slug": "vancouver",
    "main": "Clouds",
-   "dt": 1796505897
+   "dt": 1796524984
   },
   {
    "city": "Mexico City",
    "slug": "mexico-city",
    "main": "Clear",
-   "dt": 1796506115
+   "dt": 1796524899
   },
   {
    "city": "Lima",
    "slug": "lima",
    "main": "Clear",
-   "dt": 1796506115
+   "dt": 1796524984
   },
   {
    "city": "Sao Paulo",
    "slug": "sao-paulo",
-   "main": "Clouds",
-   "dt": 1796505817
+   "main": "Rain",
+   "dt": 1796524984
   },
   {
    "city": "Buenos Aires",
    "slug": "buenos-aires",
-   "main": "Rain",
-   "dt": 1796505937
+   "main": "Clear",
+   "dt": 1796524801
   },
   {
    "city": "London",
    "slug": "london",
    "main": "Clouds",
-   "dt": 1796506044
+   "dt": 1796524779
   },
   {
    "city": "Paris",
    "slug": "paris",
    "main": "Clouds",
-   "dt": 1796505884
+   "dt": 1796524968
   },
   {
    "city": "Berlin",
    "slug": "berlin",
    "main": "Fog",
-   "dt": 1796506116
+   "dt": 1796524985
   },
   {
    "city": "Oslo",
    "slug": "oslo",
    "main": "Clouds",
-   "dt": 1796506117
+   "dt": 1796524986
   },
   {
    "city": "Reykjavik",
    "slug": "reykjavik",
-   "main": "Rain",
-   "dt": 1796506117
+   "main": "Clouds",
+   "dt": 1796524800
   },
   {
    "city": "Moscow",
    "slug": "moscow",
    "main": "Clouds",
-   "dt": 1796505957
+   "dt": 1796524986
   },
   {
    "city": "Cairo",
    "slug": "cairo",
    "main": "Clouds",
-   "dt": 1796505982
+   "dt": 1796524986
   },
   {
    "city": "Lagos",
    "slug": "lagos",
    "main": "Clouds",
-   "dt": 1796506117
+   "dt": 1796524896
   },
   {
    "city": "Nairobi",
    "slug": "nairobi",
-   "main": "Clear",
-   "dt": 1796506118
+   "main": "Clouds",
+   "dt": 1796524718
   },
   {
    "city": "Cape Town",
    "slug": "cape-town",
    "main": "Clear",
-   "dt": 1796505934
+   "dt": 1796524987
   },
   {
    "city": "Dubai",
    "slug": "dubai",
    "main": "Clear",
-   "dt": 1796506118
+   "dt": 1796524899
   },
   {
    "city": "Mumbai",
    "slug": "mumbai",
    "main": "Smoke",
-   "dt": 1796506118
+   "dt": 1796524988
   },
   {
    "city": "Delhi",
    "slug": "delhi",
-   "main": "Mist",
-   "dt": 1796506119
+   "main": "Fog",
+   "dt": 1796524856
   },
   {
    "city": "Bangkok",
    "slug": "bangkok",
    "main": "Clouds",
-   "dt": 1796505823
+   "dt": 1796524678
   },
   {
    "city": "Singapore",
    "slug": "singapore",
-   "main": "Rain",
-   "dt": 1796506119
+   "main": "Clouds",
+   "dt": 1796524789
   },
   {
    "city": "Hong Kong",
    "slug": "hong-kong",
    "main": "Clouds",
-   "dt": 1796506119
+   "dt": 1796524743
   },
   {
    "city": "Tokyo",
    "slug": "tokyo",
    "main": "Clouds",
-   "dt": 1796505830
+   "dt": 1796524653
   },
   {
    "city": "Seoul",
    "slug": "seoul",
-   "main": "Mist",
-   "dt": 1796506120
+   "main": "Clouds",
+   "dt": 1796524801
   },
   {
    "city": "Beijing",
    "slug": "beijing",
    "main": "Clouds",
-   "dt": 1796505981
+   "dt": 1796524921
   },
   {
    "city": "Sydney",
    "slug": "sydney",
    "main": "Clouds",
-   "dt": 1796506120
+   "dt": 1796524794
   },
   {
    "city": "Auckland",
    "slug": "auckland",
    "main": "Clouds",
-   "dt": 1796506053
+   "dt": 1796524911
   }
  ]
 }

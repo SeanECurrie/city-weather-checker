@@ -8,33 +8,33 @@
    "id": 803,
    "main": "Clouds",
    "description": "broken clouds",
-   "icon": "04n"
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 83.59,
-  "feels_like": 90.21,
-  "temp_min": 80.91,
-  "temp_max": 84.92,
-  "pressure": 1008,
-  "humidity": 72,
-  "sea_level": 1008,
-  "grnd_level": 1008
+  "temp": 89.13,
+  "feels_like": 97.14,
+  "temp_min": 87.69,
+  "temp_max": 90.9,
+  "pressure": 1011,
+  "humidity": 59,
+  "sea_level": 1011,
+  "grnd_level": 1011
  },
  "visibility": 10000,
  "wind": {
-  "speed": 4.34,
-  "deg": 267,
-  "gust": 6.58
+  "speed": 2.86,
+  "deg": 265,
+  "gust": 2.68
  },
  "clouds": {
-  "all": 82
+  "all": 79
  },
- "dt": 1796505823,
+ "dt": 1796524678,
  "sys": {
   "type": 2,
-  "id": 2112373,
+  "id": 2093772,
   "country": "TH",
   "sunrise": 1796513306,
   "sunset": 1796554167
