@@ -5,38 +5,41 @@
  },
  "weather": [
   {
-   "id": 803,
-   "main": "Clouds",
-   "description": "broken clouds",
-   "icon": "04n"
+   "id": 500,
+   "main": "Rain",
+   "description": "light rain",
+   "icon": "10n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 81.1,
-  "feels_like": 88.34,
-  "temp_min": 80.55,
-  "temp_max": 82.92,
+  "temp": 80.55,
+  "feels_like": 87.93,
+  "temp_min": 78.66,
+  "temp_max": 80.55,
   "pressure": 1009,
-  "humidity": 88,
+  "humidity": 94,
   "sea_level": 1009,
-  "grnd_level": 1009
+  "grnd_level": 1008
  },
  "visibility": 10000,
  "wind": {
   "speed": 3.44,
-  "deg": 130
+  "deg": 60
+ },
+ "rain": {
+  "1h": 0.99
  },
  "clouds": {
   "all": 75
  },
- "dt": 1796557461,
+ "dt": 1796588379,
  "sys": {
   "type": 1,
   "id": 9470,
   "country": "SG",
-  "sunrise": 1796511249,
-  "sunset": 1796554624
+  "sunrise": 1796597674,
+  "sunset": 1796641049
  },
  "timezone": 28800,
  "id": 1880252,
