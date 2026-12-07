@@ -5,37 +5,37 @@
  },
  "weather": [
   {
-   "id": 804,
+   "id": 801,
    "main": "Clouds",
-   "description": "overcast clouds",
-   "icon": "04n"
+   "description": "few clouds",
+   "icon": "02n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 79.77,
-  "feels_like": 79.77,
-  "temp_min": 79.77,
-  "temp_max": 79.77,
-  "pressure": 1011,
-  "humidity": 84,
-  "sea_level": 1011,
-  "grnd_level": 1011
+  "temp": 77.14,
+  "feels_like": 78.78,
+  "temp_min": 77.14,
+  "temp_max": 77.14,
+  "pressure": 1010,
+  "humidity": 90,
+  "sea_level": 1010,
+  "grnd_level": 1010
  },
  "visibility": 10000,
  "wind": {
-  "speed": 1.99,
-  "deg": 204,
-  "gust": 4.72
+  "speed": 3.04,
+  "deg": 360,
+  "gust": 3.13
  },
  "clouds": {
-  "all": 100
+  "all": 19
  },
- "dt": 1796588392,
+ "dt": 1796608901,
  "sys": {
   "country": "NG",
-  "sunrise": 1796535807,
-  "sunset": 1796578128
+  "sunrise": 1796622236,
+  "sunset": 1796664549
  },
  "timezone": 3600,
  "id": 2332453,

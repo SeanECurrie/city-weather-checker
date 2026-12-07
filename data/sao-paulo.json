@@ -8,29 +8,38 @@
    "id": 701,
    "main": "Mist",
    "description": "mist",
-   "icon": "50d"
+   "icon": "50n"
+  },
+  {
+   "id": 500,
+   "main": "Rain",
+   "description": "light rain",
+   "icon": "10n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 68.54,
-  "feels_like": 69.46,
-  "temp_min": 67.55,
-  "temp_max": 70.16,
+  "temp": 67.01,
+  "feels_like": 67.96,
+  "temp_min": 65.75,
+  "temp_max": 69.46,
   "pressure": 1012,
-  "humidity": 93,
+  "humidity": 97,
   "sea_level": 1012,
   "grnd_level": 922
  },
- "visibility": 4000,
+ "visibility": 5000,
  "wind": {
-  "speed": 6.91,
-  "deg": 50
+  "speed": 5.75,
+  "deg": 360
+ },
+ "rain": {
+  "1h": 0.56
  },
  "clouds": {
   "all": 100
  },
- "dt": 1796588432,
+ "dt": 1796608813,
  "sys": {
   "type": 1,
   "id": 8394,

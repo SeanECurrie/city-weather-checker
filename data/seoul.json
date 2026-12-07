@@ -8,32 +8,32 @@
    "id": 500,
    "main": "Rain",
    "description": "light rain",
-   "icon": "10n"
+   "icon": "10d"
   }
  ],
  "base": "stations",
  "main": {
   "temp": 51.37,
-  "feels_like": 50.58,
+  "feels_like": 50.9,
   "temp_min": 51.37,
-  "temp_max": 51.37,
-  "pressure": 1016,
-  "humidity": 93,
-  "sea_level": 1016,
+  "temp_max": 55,
+  "pressure": 1015,
+  "humidity": 100,
+  "sea_level": 1015,
   "grnd_level": 1005
  },
  "visibility": 10000,
  "wind": {
-  "speed": 11.5,
-  "deg": 100
+  "speed": 8.05,
+  "deg": 80
  },
  "rain": {
-  "1h": 0.27
+  "1h": 0.13
  },
  "clouds": {
   "all": 100
  },
- "dt": 1796588565,
+ "dt": 1796608906,
  "sys": {
   "type": 1,
   "id": 8105,
