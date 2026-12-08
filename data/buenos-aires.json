@@ -8,35 +8,35 @@
    "id": 800,
    "main": "Clear",
    "description": "clear sky",
-   "icon": "01n"
+   "icon": "01d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 71.62,
-  "feels_like": 71.2,
-  "temp_min": 69.69,
+  "temp": 69.26,
+  "feels_like": 68.85,
+  "temp_min": 66.9,
   "temp_max": 72.99,
-  "pressure": 1011,
-  "humidity": 58,
-  "sea_level": 1011,
-  "grnd_level": 1011
+  "pressure": 1014,
+  "humidity": 63,
+  "sea_level": 1014,
+  "grnd_level": 1013
  },
  "visibility": 10000,
  "wind": {
-  "speed": 17.27,
-  "deg": 100
+  "speed": 6.91,
+  "deg": 340
  },
  "clouds": {
   "all": 0
  },
- "dt": 1796690747,
+ "dt": 1796730480,
  "sys": {
-  "type": 2,
-  "id": 2136141,
+  "type": 1,
+  "id": 8224,
   "country": "AR",
-  "sunrise": 1796632423,
-  "sunset": 1796684192
+  "sunrise": 1796718826,
+  "sunset": 1796770640
  },
  "timezone": -10800,
  "id": 3435910,

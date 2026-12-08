@@ -5,50 +5,35 @@
  },
  "weather": [
   {
-   "id": 310,
-   "main": "Drizzle",
-   "description": "light intensity drizzle rain",
-   "icon": "09n"
-  },
-  {
-   "id": 701,
-   "main": "Mist",
-   "description": "mist",
-   "icon": "50n"
-  },
-  {
-   "id": 500,
-   "main": "Rain",
-   "description": "light rain",
-   "icon": "10n"
+   "id": 803,
+   "main": "Clouds",
+   "description": "broken clouds",
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 34.68,
-  "feels_like": 24.66,
-  "temp_min": 33.82,
-  "temp_max": 37.02,
-  "pressure": 1029,
-  "humidity": 98,
-  "sea_level": 1029,
-  "grnd_level": 1024
+  "temp": 42.89,
+  "feels_like": 37.08,
+  "temp_min": 41.95,
+  "temp_max": 44.82,
+  "pressure": 1025,
+  "humidity": 88,
+  "sea_level": 1025,
+  "grnd_level": 1020
  },
- "visibility": 4100,
+ "visibility": 10000,
  "wind": {
-  "speed": 16.11,
-  "deg": 240
- },
- "rain": {
-  "1h": 0.13
+  "speed": 10.36,
+  "deg": 310
  },
  "clouds": {
   "all": 75
  },
- "dt": 1796690748,
+ "dt": 1796730302,
  "sys": {
   "type": 2,
-  "id": 2004886,
+  "id": 2033447,
   "country": "DE",
   "sunrise": 1796713417,
   "sunset": 1796741581
