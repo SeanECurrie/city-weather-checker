@@ -5,33 +5,33 @@
  },
  "weather": [
   {
-   "id": 803,
+   "id": 801,
    "main": "Clouds",
-   "description": "broken clouds",
-   "icon": "04n"
+   "description": "few clouds",
+   "icon": "02d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 76.73,
-  "feels_like": 77.16,
-  "temp_min": 76.73,
-  "temp_max": 76.73,
-  "pressure": 1011,
-  "humidity": 65,
-  "sea_level": 1011,
-  "grnd_level": 1011
+  "temp": 83.48,
+  "feels_like": 82.92,
+  "temp_min": 83.48,
+  "temp_max": 83.48,
+  "pressure": 1012,
+  "humidity": 41,
+  "sea_level": 1012,
+  "grnd_level": 1012
  },
  "visibility": 10000,
  "wind": {
-  "speed": 2.1,
-  "deg": 342,
-  "gust": 2.24
+  "speed": 2.89,
+  "deg": 348,
+  "gust": 5.37
  },
  "clouds": {
-  "all": 73
+  "all": 16
  },
- "dt": 1796772316,
+ "dt": 1796802838,
  "sys": {
   "country": "NG",
   "sunrise": 1796795094,
