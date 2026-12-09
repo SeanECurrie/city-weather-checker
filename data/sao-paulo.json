@@ -5,35 +5,38 @@
  },
  "weather": [
   {
-   "id": 800,
-   "main": "Clear",
-   "description": "clear sky",
-   "icon": "01n"
+   "id": 500,
+   "main": "Rain",
+   "description": "light rain",
+   "icon": "10n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 66.97,
-  "feels_like": 67.55,
-  "temp_min": 66.45,
-  "temp_max": 68.45,
+  "temp": 68.34,
+  "feels_like": 69.3,
+  "temp_min": 67.55,
+  "temp_max": 70.05,
   "pressure": 1015,
-  "humidity": 89,
+  "humidity": 94,
   "sea_level": 1015,
   "grnd_level": 926
  },
  "visibility": 10000,
  "wind": {
-  "speed": 6.91,
-  "deg": 110
+  "speed": 3.44,
+  "deg": 130
+ },
+ "rain": {
+  "1h": 0.45
  },
  "clouds": {
-  "all": 0
+  "all": 100
  },
- "dt": 1796802835,
+ "dt": 1796858632,
  "sys": {
-  "type": 2,
-  "id": 2082654,
+  "type": 1,
+  "id": 8394,
   "country": "BR",
   "sunrise": 1796803964,
   "sunset": 1796852717
