@@ -8,35 +8,35 @@
    "id": 804,
    "main": "Clouds",
    "description": "overcast clouds",
-   "icon": "04n"
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 68.67,
-  "feels_like": 68.81,
-  "temp_min": 64.96,
-  "temp_max": 71.62,
-  "pressure": 1017,
-  "humidity": 76,
-  "sea_level": 1017,
-  "grnd_level": 1012
+  "temp": 66.52,
+  "feels_like": 67.01,
+  "temp_min": 62.74,
+  "temp_max": 68.34,
+  "pressure": 1020,
+  "humidity": 88,
+  "sea_level": 1020,
+  "grnd_level": 1014
  },
  "visibility": 10000,
  "wind": {
-  "speed": 11.01,
-  "deg": 10
+  "speed": 8.01,
+  "deg": 80
  },
  "clouds": {
   "all": 100
  },
- "dt": 1796902103,
+ "dt": 1796964242,
  "sys": {
   "type": 2,
   "id": 9000003,
   "country": "HK",
-  "sunrise": 1796856717,
-  "sunset": 1796895612
+  "sunrise": 1796943154,
+  "sunset": 1796982028
  },
  "timezone": 28800,
  "id": 1819729,

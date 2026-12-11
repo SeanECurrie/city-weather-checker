@@ -5,41 +5,35 @@
  },
  "weather": [
   {
-   "id": 701,
-   "main": "Mist",
-   "description": "mist",
-   "icon": "50n"
-  },
-  {
-   "id": 721,
-   "main": "Haze",
-   "description": "haze",
-   "icon": "50n"
+   "id": 802,
+   "main": "Clouds",
+   "description": "scattered clouds",
+   "icon": "03n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 49.93,
-  "feels_like": 47.71,
-  "temp_min": 49.93,
-  "temp_max": 53.22,
-  "pressure": 1025,
-  "humidity": 87,
-  "sea_level": 1025,
-  "grnd_level": 782
+  "temp": 54.99,
+  "feels_like": 53.38,
+  "temp_min": 54.95,
+  "temp_max": 55.33,
+  "pressure": 1027,
+  "humidity": 68,
+  "sea_level": 1027,
+  "grnd_level": 784
  },
- "visibility": 4828,
+ "visibility": 10000,
  "wind": {
-  "speed": 5.75,
-  "deg": 60
+  "speed": 9.22,
+  "deg": 310
  },
  "clouds": {
-  "all": 75
+  "all": 40
  },
- "dt": 1796902200,
+ "dt": 1796964073,
  "sys": {
-  "type": 1,
-  "id": 7146,
+  "type": 2,
+  "id": 47729,
   "country": "MX",
   "sunrise": 1796907596,
   "sunset": 1796947141
