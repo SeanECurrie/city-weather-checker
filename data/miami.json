@@ -5,38 +5,38 @@
  },
  "weather": [
   {
-   "id": 803,
-   "main": "Clouds",
-   "description": "broken clouds",
-   "icon": "04n"
+   "id": 800,
+   "main": "Clear",
+   "description": "clear sky",
+   "icon": "01d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 71.37,
-  "feels_like": 71.58,
-  "temp_min": 69.8,
-  "temp_max": 73.02,
-  "pressure": 1017,
-  "humidity": 72,
-  "sea_level": 1017,
-  "grnd_level": 1016
+  "temp": 69.26,
+  "feels_like": 67.77,
+  "temp_min": 66.99,
+  "temp_max": 70.02,
+  "pressure": 1020,
+  "humidity": 40,
+  "sea_level": 1020,
+  "grnd_level": 1019
  },
  "visibility": 10000,
  "wind": {
-  "speed": 14.97,
-  "deg": 320
+  "speed": 11.5,
+  "deg": 360
  },
  "clouds": {
-  "all": 75
+  "all": 0
  },
- "dt": 1796963956,
+ "dt": 1797025687,
  "sys": {
   "type": 2,
   "id": 2009435,
   "country": "US",
-  "sunrise": 1796903806,
-  "sunset": 1796941840
+  "sunrise": 1796990244,
+  "sunset": 1797028255
  },
  "timezone": -18000,
  "id": 4164138,

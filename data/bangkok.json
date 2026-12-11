@@ -8,36 +8,36 @@
    "id": 800,
    "main": "Clear",
    "description": "clear sky",
-   "icon": "01d"
+   "icon": "01n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 93.34,
-  "feels_like": 105.39,
-  "temp_min": 91.29,
-  "temp_max": 93.88,
-  "pressure": 1012,
-  "humidity": 56,
-  "sea_level": 1012,
-  "grnd_level": 1011
+  "temp": 80.83,
+  "feels_like": 88.83,
+  "temp_min": 80.49,
+  "temp_max": 80.91,
+  "pressure": 1011,
+  "humidity": 94,
+  "sea_level": 1011,
+  "grnd_level": 1010
  },
  "visibility": 10000,
  "wind": {
-  "speed": 2.35,
-  "deg": 100,
-  "gust": 3.85
+  "speed": 2.55,
+  "deg": 231,
+  "gust": 2.77
  },
  "clouds": {
   "all": 0
  },
- "dt": 1796964181,
+ "dt": 1797025778,
  "sys": {
   "type": 2,
-  "id": 2093772,
+  "id": 2135994,
   "country": "TH",
-  "sunrise": 1796945470,
-  "sunset": 1796986261
+  "sunrise": 1797031903,
+  "sunset": 1797072682
  },
  "timezone": 25200,
  "id": 1609350,

@@ -5,39 +5,38 @@
  },
  "weather": [
   {
-   "id": 803,
+   "id": 801,
    "main": "Clouds",
-   "description": "broken clouds",
-   "icon": "04d"
+   "description": "few clouds",
+   "icon": "02d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 70.63,
-  "feels_like": 71.53,
-  "temp_min": 70.29,
-  "temp_max": 72.84,
-  "pressure": 1013,
-  "humidity": 88,
-  "sea_level": 1013,
+  "temp": 69.64,
+  "feels_like": 69.93,
+  "temp_min": 68.41,
+  "temp_max": 70.72,
+  "pressure": 1012,
+  "humidity": 77,
+  "sea_level": 1012,
   "grnd_level": 1009
  },
  "visibility": 10000,
  "wind": {
-  "speed": 16.11,
-  "deg": 310,
-  "gust": 27.63
+  "speed": 17.27,
+  "deg": 250
  },
  "clouds": {
-  "all": 75
+  "all": 20
  },
- "dt": 1796964186,
+ "dt": 1797025847,
  "sys": {
   "type": 2,
   "id": 2012285,
   "country": "NZ",
-  "sunrise": 1796921711,
-  "sunset": 1796974370
+  "sunrise": 1797008119,
+  "sunset": 1797060816
  },
  "timezone": 46800,
  "id": 2193733,
