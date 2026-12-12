@@ -5,36 +5,36 @@
  },
  "weather": [
   {
-   "id": 800,
-   "main": "Clear",
-   "description": "clear sky",
-   "icon": "01n"
+   "id": 804,
+   "main": "Clouds",
+   "description": "overcast clouds",
+   "icon": "04n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 80.83,
-  "feels_like": 88.83,
-  "temp_min": 80.49,
-  "temp_max": 80.91,
-  "pressure": 1011,
-  "humidity": 94,
-  "sea_level": 1011,
-  "grnd_level": 1010
+  "temp": 89.98,
+  "feels_like": 101.98,
+  "temp_min": 87.91,
+  "temp_max": 91.92,
+  "pressure": 1010,
+  "humidity": 64,
+  "sea_level": 1010,
+  "grnd_level": 1009
  },
  "visibility": 10000,
  "wind": {
-  "speed": 2.55,
-  "deg": 231,
-  "gust": 2.77
+  "speed": 3.85,
+  "deg": 111,
+  "gust": 5.55
  },
  "clouds": {
-  "all": 0
+  "all": 97
  },
- "dt": 1797025778,
+ "dt": 1797076116,
  "sys": {
   "type": 2,
-  "id": 2135994,
+  "id": 2112373,
   "country": "TH",
   "sunrise": 1797031903,
   "sunset": 1797072682

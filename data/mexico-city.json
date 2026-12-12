@@ -8,35 +8,35 @@
    "id": 803,
    "main": "Clouds",
    "description": "broken clouds",
-   "icon": "04d"
+   "icon": "04n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 68.97,
-  "feels_like": 67.73,
-  "temp_min": 68.95,
-  "temp_max": 71.22,
-  "pressure": 1015,
-  "humidity": 46,
-  "sea_level": 1015,
-  "grnd_level": 777
+  "temp": 52.84,
+  "feels_like": 51.49,
+  "temp_min": 49.93,
+  "temp_max": 55.11,
+  "pressure": 1019,
+  "humidity": 78,
+  "sea_level": 1019,
+  "grnd_level": 779
  },
  "visibility": 10000,
  "wind": {
-  "speed": 3,
-  "deg": 50
+  "speed": 2.3,
+  "deg": 70
  },
  "clouds": {
-  "all": 70
+  "all": 75
  },
- "dt": 1797025995,
+ "dt": 1797075918,
  "sys": {
   "type": 2,
-  "id": 47729,
+  "id": 2097454,
   "country": "MX",
-  "sunrise": 1796994031,
-  "sunset": 1797033559
+  "sunrise": 1797080466,
+  "sunset": 1797119979
  },
  "timezone": -21600,
  "id": 3530597,
