@@ -8,35 +8,35 @@
    "id": 701,
    "main": "Mist",
    "description": "mist",
-   "icon": "50d"
+   "icon": "50n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 57.13,
-  "feels_like": 56.39,
-  "temp_min": 55.49,
-  "temp_max": 57.13,
-  "pressure": 1017,
-  "humidity": 82,
-  "sea_level": 1017,
-  "grnd_level": 991
+  "temp": 52.09,
+  "feels_like": 51.28,
+  "temp_min": 51.73,
+  "temp_max": 55.29,
+  "pressure": 1015,
+  "humidity": 91,
+  "sea_level": 1015,
+  "grnd_level": 989
  },
- "visibility": 1500,
+ "visibility": 1800,
  "wind": {
-  "speed": 9.22,
-  "deg": 300
+  "speed": 6.91,
+  "deg": 260
  },
  "clouds": {
-  "all": 75
+  "all": 0
  },
- "dt": 1797135542,
+ "dt": 1797190138,
  "sys": {
   "type": 1,
   "id": 9161,
   "country": "IN",
-  "sunrise": 1797125701,
-  "sunset": 1797162926
+  "sunrise": 1797212139,
+  "sunset": 1797249344
  },
  "timezone": 19800,
  "id": 1273294,

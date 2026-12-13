@@ -5,34 +5,35 @@
  },
  "weather": [
   {
-   "id": 804,
+   "id": 802,
    "main": "Clouds",
-   "description": "overcast clouds",
-   "icon": "04d"
+   "description": "scattered clouds",
+   "icon": "03n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 60.73,
-  "feels_like": 59.85,
-  "temp_min": 60.73,
-  "temp_max": 60.73,
+  "temp": 67.87,
+  "feels_like": 67.37,
+  "temp_min": 67.87,
+  "temp_max": 67.87,
   "pressure": 1018,
-  "humidity": 71,
+  "humidity": 64,
   "sea_level": 1018,
-  "grnd_level": 838
+  "grnd_level": 839
  },
  "visibility": 10000,
  "wind": {
-  "speed": 6.15,
-  "deg": 22,
-  "gust": 24.83
+  "speed": 12.66,
+  "deg": 30
  },
  "clouds": {
-  "all": 97
+  "all": 40
  },
- "dt": 1797135541,
+ "dt": 1797190136,
  "sys": {
+  "type": 1,
+  "id": 2558,
   "country": "KE",
   "sunrise": 1797132064,
   "sunset": 1797175961
