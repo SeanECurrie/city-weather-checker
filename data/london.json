@@ -8,36 +8,35 @@
    "id": 803,
    "main": "Clouds",
    "description": "broken clouds",
-   "icon": "04n"
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 45.46,
-  "feels_like": 41.23,
-  "temp_min": 43.05,
-  "temp_max": 47.08,
+  "temp": 50.79,
+  "feels_like": 49.57,
+  "temp_min": 49.55,
+  "temp_max": 52.09,
   "pressure": 1020,
-  "humidity": 86,
+  "humidity": 85,
   "sea_level": 1020,
   "grnd_level": 1018
  },
  "visibility": 10000,
  "wind": {
-  "speed": 8.01,
-  "deg": 196,
-  "gust": 8.99
+  "speed": 12.66,
+  "deg": 240
  },
  "clouds": {
-  "all": 82
+  "all": 80
  },
- "dt": 1797189842,
+ "dt": 1797237325,
  "sys": {
   "type": 2,
   "id": 2075535,
   "country": "GB",
-  "sunrise": 1797148676,
-  "sunset": 1797177088
+  "sunrise": 1797235130,
+  "sunset": 1797263489
  },
  "timezone": 0,
  "id": 2643743,

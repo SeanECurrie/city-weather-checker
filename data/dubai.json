@@ -8,36 +8,35 @@
    "id": 800,
    "main": "Clear",
    "description": "clear sky",
-   "icon": "01n"
+   "icon": "01d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 68.25,
-  "feels_like": 67.64,
-  "temp_min": 64.65,
-  "temp_max": 68.25,
-  "pressure": 1016,
-  "humidity": 61,
-  "sea_level": 1016,
-  "grnd_level": 1019
+  "temp": 78.98,
+  "feels_like": 78.98,
+  "temp_min": 78.73,
+  "temp_max": 80.26,
+  "pressure": 1015,
+  "humidity": 44,
+  "sea_level": 1015,
+  "grnd_level": 1017
  },
  "visibility": 10000,
  "wind": {
-  "speed": 5.55,
-  "deg": 89,
-  "gust": 8.81
+  "speed": 4.61,
+  "deg": 0
  },
  "clouds": {
   "all": 0
  },
- "dt": 1797190074,
+ "dt": 1797237888,
  "sys": {
-  "type": 2,
-  "id": 2135873,
+  "type": 1,
+  "id": 7537,
   "country": "AE",
-  "sunrise": 1797130521,
-  "sunset": 1797168628
+  "sunrise": 1797216957,
+  "sunset": 1797255047
  },
  "timezone": 14400,
  "id": 292223,

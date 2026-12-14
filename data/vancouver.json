@@ -8,36 +8,35 @@
    "id": 804,
    "main": "Clouds",
    "description": "overcast clouds",
-   "icon": "04d"
+   "icon": "04n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 40.19,
-  "feels_like": 40.19,
-  "temp_min": 38.21,
-  "temp_max": 41.95,
-  "pressure": 1021,
-  "humidity": 92,
-  "sea_level": 1021,
-  "grnd_level": 994
+  "temp": 39.72,
+  "feels_like": 33.15,
+  "temp_min": 38.28,
+  "temp_max": 40.44,
+  "pressure": 1023,
+  "humidity": 97,
+  "sea_level": 1023,
+  "grnd_level": 996
  },
  "visibility": 10000,
  "wind": {
-  "speed": 1.01,
-  "deg": 79,
-  "gust": 5.01
+  "speed": 10.36,
+  "deg": 50
  },
  "clouds": {
   "all": 100
  },
- "dt": 1797189978,
+ "dt": 1797237790,
  "sys": {
   "type": 2,
   "id": 2011597,
   "country": "CA",
-  "sunrise": 1797177575,
-  "sunset": 1797207244
+  "sunrise": 1797264026,
+  "sunset": 1797293649
  },
  "timezone": -25200,
  "id": 6173331,
