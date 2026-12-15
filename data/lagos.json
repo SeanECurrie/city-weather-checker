@@ -13,29 +13,29 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 89.6,
-  "feels_like": 97.16,
-  "temp_min": 89.6,
-  "temp_max": 89.6,
-  "pressure": 1014,
-  "humidity": 57,
-  "sea_level": 1014,
-  "grnd_level": 1014
+  "temp": 76.96,
+  "feels_like": 77.56,
+  "temp_min": 76.96,
+  "temp_max": 76.96,
+  "pressure": 1013,
+  "humidity": 68,
+  "sea_level": 1013,
+  "grnd_level": 1013
  },
  "visibility": 10000,
  "wind": {
-  "speed": 3,
-  "deg": 311,
-  "gust": 3.38
+  "speed": 1.88,
+  "deg": 21,
+  "gust": 3.6
  },
  "clouds": {
-  "all": 7
+  "all": 0
  },
- "dt": 1797237906,
+ "dt": 1797316228,
  "sys": {
   "country": "NG",
-  "sunrise": 1797227241,
-  "sunset": 1797269517
+  "sunrise": 1797313671,
+  "sunset": 1797355943
  },
  "timezone": 3600,
  "id": 2332453,

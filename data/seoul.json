@@ -8,35 +8,35 @@
    "id": 803,
    "main": "Clouds",
    "description": "broken clouds",
-   "icon": "04n"
+   "icon": "04d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 45.97,
-  "feels_like": 40.51,
-  "temp_min": 45.97,
-  "temp_max": 46,
-  "pressure": 1027,
+  "temp": 47.77,
+  "feels_like": 43.14,
+  "temp_min": 47.77,
+  "temp_max": 47.8,
+  "pressure": 1028,
   "humidity": 53,
-  "sea_level": 1027,
-  "grnd_level": 1017
+  "sea_level": 1028,
+  "grnd_level": 1018
  },
  "visibility": 10000,
  "wind": {
-  "speed": 11.5,
-  "deg": 70
+  "speed": 10.36,
+  "deg": 100
  },
  "clouds": {
   "all": 75
  },
- "dt": 1797237661,
+ "dt": 1797316041,
  "sys": {
   "type": 1,
   "id": 8105,
   "country": "KR",
-  "sunrise": 1797201522,
-  "sunset": 1797236067
+  "sunrise": 1797287964,
+  "sunset": 1797322481
  },
  "timezone": 32400,
  "id": 1835848,
