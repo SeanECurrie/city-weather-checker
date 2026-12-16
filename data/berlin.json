@@ -9,40 +9,34 @@
    "main": "Drizzle",
    "description": "light intensity drizzle",
    "icon": "09n"
-  },
-  {
-   "id": 701,
-   "main": "Mist",
-   "description": "mist",
-   "icon": "50n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 42.1,
-  "feels_like": 37.72,
-  "temp_min": 38.7,
-  "temp_max": 46.81,
-  "pressure": 1020,
-  "humidity": 99,
-  "sea_level": 1020,
-  "grnd_level": 1015
+  "temp": 47.05,
+  "feels_like": 42.67,
+  "temp_min": 44.94,
+  "temp_max": 48.33,
+  "pressure": 1023,
+  "humidity": 98,
+  "sea_level": 1023,
+  "grnd_level": 1018
  },
- "visibility": 3600,
+ "visibility": 6000,
  "wind": {
-  "speed": 6.91,
+  "speed": 9.22,
   "deg": 240
  },
  "clouds": {
-  "all": 100
+  "all": 75
  },
- "dt": 1797316279,
+ "dt": 1797388417,
  "sys": {
   "type": 2,
   "id": 2004886,
   "country": "DE",
-  "sunrise": 1797318646,
-  "sunset": 1797346329
+  "sunrise": 1797405096,
+  "sunset": 1797432736
  },
  "timezone": 3600,
  "id": 2950159,

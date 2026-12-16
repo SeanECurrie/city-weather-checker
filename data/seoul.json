@@ -5,38 +5,41 @@
  },
  "weather": [
   {
-   "id": 803,
-   "main": "Clouds",
-   "description": "broken clouds",
-   "icon": "04d"
+   "id": 500,
+   "main": "Rain",
+   "description": "light rain",
+   "icon": "10d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 47.77,
-  "feels_like": 43.14,
-  "temp_min": 47.77,
-  "temp_max": 47.8,
-  "pressure": 1028,
-  "humidity": 53,
-  "sea_level": 1028,
-  "grnd_level": 1018
+  "temp": 42.37,
+  "feels_like": 36,
+  "temp_min": 42.37,
+  "temp_max": 42.4,
+  "pressure": 1027,
+  "humidity": 100,
+  "sea_level": 1027,
+  "grnd_level": 1016
  },
  "visibility": 10000,
  "wind": {
-  "speed": 10.36,
-  "deg": 100
+  "speed": 11.5,
+  "deg": 140
+ },
+ "rain": {
+  "1h": 0.75
  },
  "clouds": {
-  "all": 75
+  "all": 100
  },
- "dt": 1797316041,
+ "dt": 1797388417,
  "sys": {
   "type": 1,
   "id": 8105,
   "country": "KR",
-  "sunrise": 1797287964,
-  "sunset": 1797322481
+  "sunrise": 1797374404,
+  "sunset": 1797408898
  },
  "timezone": 32400,
  "id": 1835848,

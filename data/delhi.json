@@ -5,38 +5,38 @@
  },
  "weather": [
   {
-   "id": 721,
-   "main": "Haze",
-   "description": "haze",
+   "id": 741,
+   "main": "Fog",
+   "description": "fog",
    "icon": "50d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 64.33,
-  "feels_like": 63.05,
-  "temp_min": 62.69,
-  "temp_max": 64.33,
+  "temp": 42.73,
+  "feels_like": 42.73,
+  "temp_min": 42.73,
+  "temp_max": 51.89,
   "pressure": 1019,
-  "humidity": 55,
+  "humidity": 100,
   "sea_level": 1019,
   "grnd_level": 993
  },
- "visibility": 2000,
+ "visibility": 800,
  "wind": {
-  "speed": 9.22,
-  "deg": 230
+  "speed": 2.3,
+  "deg": 0
  },
  "clouds": {
-  "all": 20
+  "all": 40
  },
- "dt": 1797316190,
+ "dt": 1797388656,
  "sys": {
   "type": 1,
   "id": 9161,
   "country": "IN",
-  "sunrise": 1797298576,
-  "sunset": 1797335762
+  "sunrise": 1797385012,
+  "sunset": 1797422182
  },
  "timezone": 19800,
  "id": 1273294,
