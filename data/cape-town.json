@@ -8,32 +8,32 @@
    "id": 800,
    "main": "Clear",
    "description": "clear sky",
-   "icon": "01n"
+   "icon": "01d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 62.67,
-  "feels_like": 61.7,
-  "temp_min": 61.88,
-  "temp_max": 66.11,
+  "temp": 80.58,
+  "feels_like": 81.45,
+  "temp_min": 80.58,
+  "temp_max": 82.81,
   "pressure": 1013,
-  "humidity": 65,
+  "humidity": 51,
   "sea_level": 1013,
-  "grnd_level": 1011
+  "grnd_level": 1012
  },
  "visibility": 10000,
  "wind": {
-  "speed": 10.36,
-  "deg": 210
+  "speed": 14.97,
+  "deg": 180
  },
  "clouds": {
   "all": 0
  },
- "dt": 1797388598,
+ "dt": 1797430400,
  "sys": {
   "type": 2,
-  "id": 2073005,
+  "id": 2087433,
   "country": "ZA",
   "sunrise": 1797391795,
   "sunset": 1797443629

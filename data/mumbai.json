@@ -8,29 +8,29 @@
    "id": 711,
    "main": "Smoke",
    "description": "smoke",
-   "icon": "50d"
+   "icon": "50n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 76.98,
-  "feels_like": 77.05,
-  "temp_min": 71.49,
-  "temp_max": 76.98,
-  "pressure": 1015,
-  "humidity": 57,
-  "sea_level": 1015,
-  "grnd_level": 1014
+  "temp": 82.38,
+  "feels_like": 82.29,
+  "temp_min": 82.38,
+  "temp_max": 82.38,
+  "pressure": 1013,
+  "humidity": 44,
+  "sea_level": 1013,
+  "grnd_level": 1012
  },
- "visibility": 2200,
+ "visibility": 3000,
  "wind": {
-  "speed": 3.44,
-  "deg": 80
+  "speed": 5.75,
+  "deg": 350
  },
  "clouds": {
-  "all": 62
+  "all": 20
  },
- "dt": 1797388560,
+ "dt": 1797430401,
  "sys": {
   "type": 1,
   "id": 9052,
