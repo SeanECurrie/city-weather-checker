@@ -8,29 +8,32 @@
    "id": 600,
    "main": "Snow",
    "description": "light snow",
-   "icon": "13n"
+   "icon": "13d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 12.06,
-  "feels_like": -0.54,
-  "temp_min": 9.55,
-  "temp_max": 14.49,
-  "pressure": 992,
+  "temp": 15.91,
+  "feels_like": 3.31,
+  "temp_min": 14.56,
+  "temp_max": 20.35,
+  "pressure": 981,
   "humidity": 85,
-  "sea_level": 992,
-  "grnd_level": 989
+  "sea_level": 981,
+  "grnd_level": 978
  },
  "visibility": 10000,
  "wind": {
-  "speed": 10.36,
+  "speed": 11.5,
   "deg": 40
+ },
+ "snow": {
+  "1h": 0.13
  },
  "clouds": {
   "all": 100
  },
- "dt": 1797429961,
+ "dt": 1797459142,
  "sys": {
   "type": 2,
   "id": 2008005,

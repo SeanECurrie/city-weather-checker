@@ -5,10 +5,10 @@
  },
  "weather": [
   {
-   "id": 801,
-   "main": "Clouds",
-   "description": "few clouds",
-   "icon": "02n"
+   "id": 800,
+   "main": "Clear",
+   "description": "clear sky",
+   "icon": "01n"
   }
  ],
  "base": "stations",
@@ -18,26 +18,26 @@
   "temp_min": 17.49,
   "temp_max": 17.49,
   "pressure": 1025,
-  "humidity": 80,
+  "humidity": 77,
   "sea_level": 1025,
-  "grnd_level": 1021
+  "grnd_level": 1020
  },
  "visibility": 10000,
  "wind": {
-  "speed": 1.25,
-  "deg": 339,
-  "gust": 3.04
+  "speed": 1.5,
+  "deg": 19,
+  "gust": 6.29
  },
  "clouds": {
-  "all": 12
+  "all": 7
  },
- "dt": 1797430167,
+ "dt": 1797459449,
  "sys": {
   "type": 1,
   "id": 9609,
   "country": "CN",
-  "sunrise": 1797377355,
-  "sunset": 1797411027
+  "sunrise": 1797463794,
+  "sunset": 1797497444
  },
  "timezone": 28800,
  "id": 1816670,
