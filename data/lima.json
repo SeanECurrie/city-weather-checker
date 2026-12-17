@@ -8,29 +8,29 @@
    "id": 803,
    "main": "Clouds",
    "description": "broken clouds",
-   "icon": "04d"
+   "icon": "04n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 82.38,
-  "feels_like": 86.02,
-  "temp_min": 78.42,
-  "temp_max": 82.65,
-  "pressure": 1007,
-  "humidity": 65,
-  "sea_level": 1007,
-  "grnd_level": 982
+  "temp": 79,
+  "feels_like": 79,
+  "temp_min": 77.13,
+  "temp_max": 80.91,
+  "pressure": 1009,
+  "humidity": 79,
+  "sea_level": 1009,
+  "grnd_level": 984
  },
  "visibility": 10000,
  "wind": {
-  "speed": 12.66,
-  "deg": 180
+  "speed": 14.97,
+  "deg": 170
  },
  "clouds": {
   "all": 75
  },
- "dt": 1797459438,
+ "dt": 1797475322,
  "sys": {
   "type": 2,
   "id": 2112741,
