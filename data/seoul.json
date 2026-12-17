@@ -13,30 +13,30 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 42.37,
-  "feels_like": 36.91,
-  "temp_min": 42.37,
-  "temp_max": 42.37,
-  "pressure": 1024,
+  "temp": 40.57,
+  "feels_like": 35.87,
+  "temp_min": 40.57,
+  "temp_max": 42.4,
+  "pressure": 1025,
   "humidity": 70,
-  "sea_level": 1024,
-  "grnd_level": 1013
+  "sea_level": 1025,
+  "grnd_level": 1016
  },
- "visibility": 10000,
+ "visibility": 7000,
  "wind": {
-  "speed": 9.22,
-  "deg": 260
+  "speed": 6.91,
+  "deg": 270
  },
  "clouds": {
   "all": 75
  },
- "dt": 1797500288,
+ "dt": 1797524888,
  "sys": {
   "type": 1,
   "id": 8105,
   "country": "KR",
-  "sunrise": 1797460842,
-  "sunset": 1797495316
+  "sunrise": 1797547278,
+  "sunset": 1797581736
  },
  "timezone": 32400,
  "id": 1835848,
