@@ -8,29 +8,29 @@
    "id": 721,
    "main": "Haze",
    "description": "haze",
-   "icon": "50n"
+   "icon": "50d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 54.36,
-  "feels_like": 52.83,
-  "temp_min": 53.42,
-  "temp_max": 54.36,
-  "pressure": 1019,
-  "humidity": 71,
-  "sea_level": 1019,
-  "grnd_level": 1019
+  "temp": 63.36,
+  "feels_like": 61.97,
+  "temp_min": 62.42,
+  "temp_max": 63.36,
+  "pressure": 1021,
+  "humidity": 55,
+  "sea_level": 1021,
+  "grnd_level": 1020
  },
  "visibility": 4000,
  "wind": {
-  "speed": 5.75,
-  "deg": 250
+  "speed": 9.22,
+  "deg": 240
  },
  "clouds": {
-  "all": 4
+  "all": 53
  },
- "dt": 1797475486,
+ "dt": 1797500163,
  "sys": {
   "type": 1,
   "id": 2514,
