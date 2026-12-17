@@ -13,25 +13,25 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 30.72,
-  "feels_like": 22.15,
-  "temp_min": 30.63,
-  "temp_max": 31.37,
-  "pressure": 1015,
-  "humidity": 55,
-  "sea_level": 1015,
-  "grnd_level": 997
+  "temp": 32.72,
+  "feels_like": 24.73,
+  "temp_min": 32.43,
+  "temp_max": 33.39,
+  "pressure": 1016,
+  "humidity": 58,
+  "sea_level": 1016,
+  "grnd_level": 996
  },
  "visibility": 10000,
  "wind": {
-  "speed": 9.98,
-  "deg": 221,
-  "gust": 21.45
+  "speed": 9.78,
+  "deg": 223,
+  "gust": 20.89
  },
  "clouds": {
   "all": 100
  },
- "dt": 1797524752,
+ "dt": 1797540053,
  "sys": {
   "type": 2,
   "id": 2095214,

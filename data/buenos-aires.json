@@ -5,36 +5,38 @@
  },
  "weather": [
   {
-   "id": 804,
-   "main": "Clouds",
-   "description": "overcast clouds",
-   "icon": "04d"
+   "id": 500,
+   "main": "Rain",
+   "description": "light rain",
+   "icon": "10d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 88.09,
-  "feels_like": 88.86,
-  "temp_min": 85.84,
-  "temp_max": 89.83,
-  "pressure": 1006,
-  "humidity": 43,
-  "sea_level": 1006,
-  "grnd_level": 1005
+  "temp": 78.12,
+  "feels_like": 78.12,
+  "temp_min": 71.44,
+  "temp_max": 78.53,
+  "pressure": 1003,
+  "humidity": 53,
+  "sea_level": 1003,
+  "grnd_level": 1002
  },
- "visibility": 10000,
+ "visibility": 9000,
  "wind": {
-  "speed": 8.81,
-  "deg": 23,
-  "gust": 11.65
+  "speed": 5.75,
+  "deg": 190
+ },
+ "rain": {
+  "1h": 0.8
  },
  "clouds": {
-  "all": 100
+  "all": 75
  },
- "dt": 1797524805,
+ "dt": 1797540206,
  "sys": {
-  "type": 2,
-  "id": 2136452,
+  "type": 1,
+  "id": 8224,
   "country": "AR",
   "sunrise": 1797496540,
   "sunset": 1797548618
