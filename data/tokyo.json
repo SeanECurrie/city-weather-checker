@@ -5,38 +5,39 @@
  },
  "weather": [
   {
-   "id": 800,
-   "main": "Clear",
-   "description": "clear sky",
-   "icon": "01n"
+   "id": 804,
+   "main": "Clouds",
+   "description": "overcast clouds",
+   "icon": "04n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 53.71,
-  "feels_like": 51.03,
-  "temp_min": 50.61,
-  "temp_max": 55.02,
+  "temp": 50.83,
+  "feels_like": 48.24,
+  "temp_min": 45.79,
+  "temp_max": 52.66,
   "pressure": 1022,
-  "humidity": 48,
+  "humidity": 56,
   "sea_level": 1022,
   "grnd_level": 1020
  },
  "visibility": 10000,
  "wind": {
-  "speed": 11.5,
-  "deg": 10
+  "speed": 9.01,
+  "deg": 353,
+  "gust": 17.63
  },
  "clouds": {
-  "all": 0
+  "all": 96
  },
- "dt": 1797597083,
+ "dt": 1797616342,
  "sys": {
   "type": 2,
   "id": 268395,
   "country": "JP",
-  "sunrise": 1797543915,
-  "sunset": 1797578995
+  "sunrise": 1797630350,
+  "sunset": 1797665417
  },
  "timezone": 32400,
  "id": 1850144,

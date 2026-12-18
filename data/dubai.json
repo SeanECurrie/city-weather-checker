@@ -8,29 +8,29 @@
    "id": 801,
    "main": "Clouds",
    "description": "few clouds",
-   "icon": "02d"
+   "icon": "02n"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 78.49,
-  "feels_like": 79.11,
-  "temp_min": 77.25,
-  "temp_max": 78.73,
-  "pressure": 1016,
-  "humidity": 65,
-  "sea_level": 1016,
-  "grnd_level": 1018
+  "temp": 76.66,
+  "feels_like": 76.14,
+  "temp_min": 75.25,
+  "temp_max": 76.93,
+  "pressure": 1019,
+  "humidity": 45,
+  "sea_level": 1019,
+  "grnd_level": 1020
  },
  "visibility": 10000,
  "wind": {
-  "speed": 12.66,
-  "deg": 340
+  "speed": 10.36,
+  "deg": 320
  },
  "clouds": {
   "all": 20
  },
- "dt": 1797597045,
+ "dt": 1797616131,
  "sys": {
   "type": 1,
   "id": 7537,
