@@ -8,30 +8,30 @@
    "id": 800,
    "main": "Clear",
    "description": "clear sky",
-   "icon": "01n"
+   "icon": "01d"
   }
  ],
  "base": "stations",
  "main": {
-  "temp": 75.11,
-  "feels_like": 75.61,
-  "temp_min": 75.11,
-  "temp_max": 75.11,
-  "pressure": 1010,
-  "humidity": 70,
-  "sea_level": 1010,
-  "grnd_level": 1010
+  "temp": 73.98,
+  "feels_like": 72.77,
+  "temp_min": 73.98,
+  "temp_max": 73.98,
+  "pressure": 1013,
+  "humidity": 36,
+  "sea_level": 1013,
+  "grnd_level": 1013
  },
  "visibility": 10000,
  "wind": {
-  "speed": 3.15,
-  "deg": 20,
-  "gust": 3.18
+  "speed": 3.71,
+  "deg": 51,
+  "gust": 13.87
  },
  "clouds": {
-  "all": 5
+  "all": 0
  },
- "dt": 1797642530,
+ "dt": 1797663346,
  "sys": {
   "country": "NG",
   "sunrise": 1797659389,

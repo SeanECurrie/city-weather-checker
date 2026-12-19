@@ -13,28 +13,27 @@
  ],
  "base": "stations",
  "main": {
-  "temp": 64.38,
-  "feels_like": 65.08,
-  "temp_min": 59.97,
-  "temp_max": 66.22,
-  "pressure": 1020,
-  "humidity": 97,
-  "sea_level": 1020,
-  "grnd_level": 1015
+  "temp": 62.33,
+  "feels_like": 62.44,
+  "temp_min": 57.43,
+  "temp_max": 64.74,
+  "pressure": 1018,
+  "humidity": 89,
+  "sea_level": 1018,
+  "grnd_level": 1012
  },
  "visibility": 10000,
  "wind": {
-  "speed": 8.19,
-  "deg": 8,
-  "gust": 9.08
+  "speed": 15.99,
+  "deg": 340
  },
  "clouds": {
   "all": 100
  },
- "dt": 1797642560,
+ "dt": 1797663332,
  "sys": {
   "type": 2,
-  "id": 9000002,
+  "id": 9000003,
   "country": "HK",
   "sunrise": 1797634628,
   "sunset": 1797673400
