@@ -15,23 +15,23 @@
  "main": {
   "temp": 33.67,
   "feels_like": 33.67,
-  "temp_min": 32.52,
-  "temp_max": 34.23,
+  "temp_min": 32.43,
+  "temp_max": 33.67,
   "pressure": 1021,
-  "humidity": 65,
+  "humidity": 64,
   "sea_level": 1021,
-  "grnd_level": 1002
+  "grnd_level": 1003
  },
  "visibility": 10000,
  "wind": {
-  "speed": 2.95,
+  "speed": 2.98,
   "deg": 276,
   "gust": 5.77
  },
  "clouds": {
   "all": 100
  },
- "dt": 1797630668,
+ "dt": 1797642705,
  "sys": {
   "type": 2,
   "id": 2095214,
